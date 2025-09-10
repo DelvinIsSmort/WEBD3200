@@ -1,0 +1,4 @@
+I learnt that pgadmin can be a royal pain in the bum if you forget your password so that took a bit but wasn't hard after I got it working.
+Using github was insanely easy.
+Setting up the migration tool on the other hand was the hardest thing because the path was weird and wasn't being accepted by vscode at first but later on it-
+accepted it without any fus after going to environment a 2nd time while setting it up.

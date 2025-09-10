@@ -2,3 +2,5 @@ I learnt that pgadmin can be a royal pain in the bum if you forget your password
 Using github was insanely easy.
 Setting up the migration tool on the other hand was the hardest thing because the path was weird and wasn't being accepted by vscode at first but later on it-
 accepted it without any fus after going to environment a 2nd time while setting it up.
+The python file was a bit hard because I was working remotely preventing me from running it, after getting it to be locally the issue was that the database name was missing-
+ capitals

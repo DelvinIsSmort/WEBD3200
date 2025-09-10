@@ -1,7 +1,7 @@
 import psycopg2
 
 conn = psycopg2.connect(
-    dbname="course_project",
+    dbname="Course_Project",
     user="postgres",
     password="PGAdmin4",
     host="localhost",

@@ -12,3 +12,4 @@ class Student(Base):
 
     def __repr__(self):
         return f"<Student(id={self.id}, name='{self.name}', age={self.age})>"
+email = Column(String(120), unique=True)

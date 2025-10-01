@@ -4,3 +4,22 @@ Setting up the migration tool on the other hand was the hardest thing because th
 accepted it without any fus after going to environment a 2nd time while setting it up.
 The python file was a bit hard because I was working remotely preventing me from running it, after getting it to be locally the issue was that the database name was missing-
  capitals
+
+ 1. How does using an ORM differ from writing raw SQL `CREATE TABLE` and `INSERT` statements?
+ Using an ORM differs from writing raw SQL CREATE TABLE and INSERT statements because ORM lets you define and manipulate database structures using code objects,
+  while raw SQL requires manually writing and executing SQL commands. ORM abstracts the database layer, whereas raw SQL gives direct control over it.
+
+2. What advantages do migrations bring in a multi-developer project?
+Migrations offer key advantages in a multi-developer project by keeping the database schema consistent across all environments. 
+They track changes to the database structure in version-controlled files, making it easier to apply updates, roll back changes, and avoid conflicts when multiple -
+-developers are working on the same project. This ensures smooth collaboration and reliable deployment.
+
+3. Where could ORM introduce performance issues compared to raw SQL?
+ORMs can introduce performance issues compared to raw SQL in situations where they generate inefficient queries, especially for complex joins or bulk operations. 
+They may also load more data than needed (known as over-fetching) or make too many database calls (N+1 query problem), which can slow down performance. 
+Raw SQL gives more control and optimization in these cases.
+
+4. How do you see ORMs helping you in larger projects (DAL patterns, testability, maintainability)?
+ORMs help in larger projects by simplifying the Data Access Layer (DAL), making code more testable through abstraction, and improving maintainability -
+-by centralizing database logic and reducing repetitive SQL. 
+They allow developers to work with familiar language constructs, making it easier to manage changes, scale the project, and onboard new team members.

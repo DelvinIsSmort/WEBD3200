@@ -1,22 +1,32 @@
-PHONY: up down logs web makemigrations migrate createsuperuser
+include .env
+export $(shell sed 's/=.*//' .env)
+
+.PHONY: build up down logs shell migrate makemigrations superuser clean
+
+build:
+\tdocker compose build
 
 up:
-	docker compose up -d --build
+\tdocker compose up
 
 down:
-	docker compose down
+\tdocker compose down
 
 logs:
-	docker compose logs -f
+\tdocker compose logs -f
 
-web:
-	docker compose exec web bash
-
-makemigrations:
-	docker compose exec web python manage.py makemigrations
+shell:
+\tdocker compose run --rm web bash
 
 migrate:
-	docker compose exec web python manage.py migrate
+\tdocker compose run --rm web python manage.py migrate
 
-createsuperuser:
-	docker compose exec web python manage.py createsuperuser
+makemigrations:
+\tdocker compose run --rm web python manage.py makemigrations
+
+superuser:
+\tdocker compose run --rm web python manage.py createsuperuser
+
+clean:
+\tdocker compose down -v --remove-orphans
+\tdocker system prune -f

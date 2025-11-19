@@ -1,7 +1,7 @@
 from django.urls import path
 from . import views
 
-app_name = "events"
+app_name = "starter"
 
 urlpatterns = [
     path("", views.event_list_view, name="event_list"),

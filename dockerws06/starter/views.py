@@ -1,6 +1,9 @@
 from django.shortcuts import render, get_object_or_404, redirect
 from .models import Event
 from .services import RegistrationService
+from django.http import HttpResponse
+def hello(request):
+    return HttpResponse("hello from Django in Docker")
 
 def event_list_view(request):
     events = Event.objects.all().order_by("date")
